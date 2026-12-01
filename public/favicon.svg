@@ -1,0 +1,29 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 512 512" width="512" height="512">
+  <defs>
+    <!-- 微弱的光晕效果 -->
+    <filter id="glow" x="-20%" y="-20%" width="140%" height="140%">
+      <feGaussianBlur stdDeviation="8" result="blur" />
+      <feComposite in="SourceGraphic" in2="blur" operator="over" />
+    </filter>
+  </defs>
+
+  <!-- 背景：墨 (Sumi) 极夜深色 -->
+  <rect width="512" height="512" rx="112" fill="#1C1C1E" />
+  
+  <!-- 内部容器：微微的内阴影质感 -->
+  <rect x="2" y="2" width="508" height="508" rx="110" fill="none" stroke="#2C2C2E" stroke-width="4" />
+
+  <g filter="url(#glow)">
+    <!-- 第一阵风：主线，最粗，代表主要的清理动作 -->
+    <path d="M 120 380 Q 240 440 380 240" fill="none" stroke="#F4F4F5" stroke-width="24" stroke-linecap="round" />
+    
+    <!-- 第二阵风：辅线，较细，带出速度感与顺滑感 -->
+    <path d="M 160 420 Q 280 470 420 290" fill="none" stroke="#A1A1A6" stroke-width="12" stroke-linecap="round" opacity="0.8" />
+    
+    <!-- 第三阵风：余韵，最细，消散在背景中 -->
+    <path d="M 220 440 Q 320 490 450 330" fill="none" stroke="#636366" stroke-width="4" stroke-linecap="round" opacity="0.5" />
+    
+    <!-- 留白处的一点星芒，代表清理后的“綺麗”状态 -->
+    <circle cx="380" cy="160" r="10" fill="#F4F4F5" />
+  </g>
+</svg>

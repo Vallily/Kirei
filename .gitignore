@@ -1,0 +1,29 @@
+node_modules
+dist
+dist-ssr
+*.local
+.env.local
+.env.*.local
+.env
+.env.*
+.DS_Store
+
+# IDEs and Editors
+.vscode/
+.idea/
+*.suo
+*.ntvs*
+*.njsproj
+*.sln
+*.sw?
+
+# Tauri
+src-tauri/target
+# src-tauri/Cargo.lock # 建议提交 Cargo.lock 以保证构建复现，不作忽略
+
+# Vite
+*.tsbuildinfo
+
+# Project specific
+.kirei_thumbnails
+.kirei_cache

@@ -1,0 +1,12 @@
+{
+  "id": "audio-workbench",
+  "name": "音频工作台",
+  "version": "0.1.0",
+  "apiVersion": 1,
+  "permissions": ["project-records", "audio-read", "legacy-import", "export-text", "reference-json:.kirei_guessed_emotions"],
+  "legacySource": {
+    "database": "kirei-tts",
+    "store": "annotations",
+    "localStorageKey": "kirei-tts-annotations"
+  }
+}
